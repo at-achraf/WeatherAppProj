@@ -14,19 +14,11 @@
 			remoteGlobalIDString = E2C6E33D30D30DCA006FCFFE;
 			remoteInfo = WeatherProj;
 		};
-		E2C6E35630D30DCD006FCFFE /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = E2C6E33630D30DCA006FCFFE /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = E2C6E33D30D30DCA006FCFFE;
-			remoteInfo = WeatherProj;
-		};
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
 		E2C6E33E30D30DCA006FCFFE /* WeatherProj.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = WeatherProj.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		E2C6E34B30D30DCD006FCFFE /* WeatherProjTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = WeatherProjTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
-		E2C6E35530D30DCD006FCFFE /* WeatherProjUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = WeatherProjUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -38,11 +30,6 @@
 		E2C6E34E30D30DCD006FCFFE /* WeatherProjTests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = WeatherProjTests;
-			sourceTree = "<group>";
-		};
-		E2C6E35830D30DCD006FCFFE /* WeatherProjUITests */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = WeatherProjUITests;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -62,13 +49,6 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		E2C6E35230D30DCD006FCFFE /* Frameworks */ = {
-			isa = PBXFrameworksBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
@@ -77,7 +57,6 @@
 			children = (
 				E2C6E34030D30DCA006FCFFE /* WeatherProj */,
 				E2C6E34E30D30DCD006FCFFE /* WeatherProjTests */,
-				E2C6E35830D30DCD006FCFFE /* WeatherProjUITests */,
 				E2C6E33F30D30DCA006FCFFE /* Products */,
 			);
 			sourceTree = "<group>";
@@ -87,7 +66,6 @@
 			children = (
 				E2C6E33E30D30DCA006FCFFE /* WeatherProj.app */,
 				E2C6E34B30D30DCD006FCFFE /* WeatherProjTests.xctest */,
-				E2C6E35530D30DCD006FCFFE /* WeatherProjUITests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -140,29 +118,6 @@
 			productReference = E2C6E34B30D30DCD006FCFFE /* WeatherProjTests.xctest */;
 			productType = "com.apple.product-type.bundle.unit-test";
 		};
-		E2C6E35430D30DCD006FCFFE /* WeatherProjUITests */ = {
-			isa = PBXNativeTarget;
-			buildConfigurationList = E2C6E36530D30DCD006FCFFE /* Build configuration list for PBXNativeTarget "WeatherProjUITests" */;
-			buildPhases = (
-				E2C6E35130D30DCD006FCFFE /* Sources */,
-				E2C6E35230D30DCD006FCFFE /* Frameworks */,
-				E2C6E35330D30DCD006FCFFE /* Resources */,
-			);
-			buildRules = (
-			);
-			dependencies = (
-				E2C6E35730D30DCD006FCFFE /* PBXTargetDependency */,
-			);
-			fileSystemSynchronizedGroups = (
-				E2C6E35830D30DCD006FCFFE /* WeatherProjUITests */,
-			);
-			name = WeatherProjUITests;
-			packageProductDependencies = (
-			);
-			productName = WeatherProjUITests;
-			productReference = E2C6E35530D30DCD006FCFFE /* WeatherProjUITests.xctest */;
-			productType = "com.apple.product-type.bundle.ui-testing";
-		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -177,10 +132,6 @@
 						CreatedOnToolsVersion = 26.3;
 					};
 					E2C6E34A30D30DCD006FCFFE = {
-						CreatedOnToolsVersion = 26.3;
-						TestTargetID = E2C6E33D30D30DCA006FCFFE;
-					};
-					E2C6E35430D30DCD006FCFFE = {
 						CreatedOnToolsVersion = 26.3;
 						TestTargetID = E2C6E33D30D30DCA006FCFFE;
 					};
@@ -202,7 +153,6 @@
 			targets = (
 				E2C6E33D30D30DCA006FCFFE /* WeatherProj */,
 				E2C6E34A30D30DCD006FCFFE /* WeatherProjTests */,
-				E2C6E35430D30DCD006FCFFE /* WeatherProjUITests */,
 			);
 		};
 /* End PBXProject section */
@@ -216,13 +166,6 @@
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 		E2C6E34930D30DCD006FCFFE /* Resources */ = {
-			isa = PBXResourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		E2C6E35330D30DCD006FCFFE /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -246,13 +189,6 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		E2C6E35130D30DCD006FCFFE /* Sources */ = {
-			isa = PBXSourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
@@ -260,11 +196,6 @@
 			isa = PBXTargetDependency;
 			target = E2C6E33D30D30DCA006FCFFE /* WeatherProj */;
 			targetProxy = E2C6E34C30D30DCD006FCFFE /* PBXContainerItemProxy */;
-		};
-		E2C6E35730D30DCD006FCFFE /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			target = E2C6E33D30D30DCA006FCFFE /* WeatherProj */;
-			targetProxy = E2C6E35630D30DCD006FCFFE /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
 
@@ -414,10 +345,10 @@
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
-				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = nonisolated;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
-				SWIFT_VERSION = 5.0;
+				SWIFT_VERSION = 6.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Debug;
@@ -446,10 +377,10 @@
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
-				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = nonisolated;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
-				SWIFT_VERSION = 5.0;
+				SWIFT_VERSION = 6.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Release;
@@ -470,7 +401,7 @@
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_EMIT_LOC_STRINGS = NO;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
-				SWIFT_VERSION = 5.0;
+				SWIFT_VERSION = 6.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/WeatherProj.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/WeatherProj";
 			};
@@ -492,49 +423,9 @@
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_EMIT_LOC_STRINGS = NO;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
-				SWIFT_VERSION = 5.0;
+				SWIFT_VERSION = 6.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/WeatherProj.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/WeatherProj";
-			};
-			name = Release;
-		};
-		E2C6E36630D30DCD006FCFFE /* Debug */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = DGNR359PG6;
-				GENERATE_INFOPLIST_FILE = YES;
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.ashraf.WeatherProjUITests;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				STRING_CATALOG_GENERATE_SYMBOLS = NO;
-				SWIFT_APPROACHABLE_CONCURRENCY = YES;
-				SWIFT_EMIT_LOC_STRINGS = NO;
-				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_TARGET_NAME = WeatherProj;
-			};
-			name = Debug;
-		};
-		E2C6E36730D30DCD006FCFFE /* Release */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = DGNR359PG6;
-				GENERATE_INFOPLIST_FILE = YES;
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.ashraf.WeatherProjUITests;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				STRING_CATALOG_GENERATE_SYMBOLS = NO;
-				SWIFT_APPROACHABLE_CONCURRENCY = YES;
-				SWIFT_EMIT_LOC_STRINGS = NO;
-				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_TARGET_NAME = WeatherProj;
 			};
 			name = Release;
 		};
@@ -564,15 +455,6 @@
 			buildConfigurations = (
 				E2C6E36330D30DCD006FCFFE /* Debug */,
 				E2C6E36430D30DCD006FCFFE /* Release */,
-			);
-			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
-		};
-		E2C6E36530D30DCD006FCFFE /* Build configuration list for PBXNativeTarget "WeatherProjUITests" */ = {
-			isa = XCConfigurationList;
-			buildConfigurations = (
-				E2C6E36630D30DCD006FCFFE /* Debug */,
-				E2C6E36730D30DCD006FCFFE /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
